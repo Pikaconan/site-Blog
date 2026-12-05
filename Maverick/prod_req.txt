@@ -1,8 +1,8 @@
-Jinja2
-moment
+Jinja2==3.1.6
+moment==0.12.1
 mistune==2.0.0a4
-pygments
-Pillow
-feedgen
-pyyaml
-chardet
+pygments==2.21.0
+Pillow==13.0.0
+feedgen==1.0.0
+pyyaml==6.0.4
+chardet==7.7.0

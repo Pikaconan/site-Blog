@@ -29,6 +29,7 @@ jobs:
 
     # Get build cache
     - uses: actions/checkout@v4
+      continue-on-error: true
       with:
         ref: 'cache'
         path: './build_cache'
@@ -36,16 +37,20 @@ jobs:
     - name: Build site
       run: |
         # 复用图片解析缓存
-        mkdir ./Maverick/cached_imgs
-        cp ./build_cache/sizeinfo.json ./Maverick/cached_imgs
+        mkdir -p ./Maverick/cached_imgs ./build_cache
+        if [ -f ./build_cache/sizeinfo.json ]; then
+          cp ./build_cache/sizeinfo.json ./Maverick/cached_imgs/
+        fi
         rm -rf ./build_cache/.git
-        
+
         cd ./Maverick
         python ./build.py -c "../conf.py"
 
         # 保存图片缓存
         cd ..
-        cp ./Maverick/cached_imgs/sizeinfo.json ./build_cache
+        if [ -f ./Maverick/cached_imgs/sizeinfo.json ]; then
+          cp ./Maverick/cached_imgs/sizeinfo.json ./build_cache/
+        fi
 
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v4

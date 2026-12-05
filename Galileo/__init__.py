@@ -203,7 +203,7 @@ class Galileo(Template):
         for index in range(total_pages):
             content = self._pages[index]
             content_next = self._pages[index-1] if index > 0 else None
-            content_prev = self._posts[index +
+            content_prev = self._pages[index +
                                        1] if index < total_pages-1 else None
 
             _, local_path = self._router.gen_by_content(content)
