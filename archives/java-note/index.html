@@ -19,7 +19,7 @@
     <script>
         var ExSearchConfig = {
             root: "",
-            api: "https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/a0cfa169e4eec00e674a0aff012e70af.json"
+            api: "https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/05f8de636859e82015da5d5b024493ca.json"
         }
     </script>
     
@@ -140,49 +140,49 @@ var _hmt = _hmt || [];
 <tr>
   <td>字节型</td>
   <td>byte</td>
-  <td>1个字节</td>
+  <td>1 个字节</td>
   <td>-128~127</td>
 </tr>
 <tr>
   <td>短整型</td>
   <td>short</td>
-  <td>2个字节</td>
+  <td>2 个字节</td>
   <td>-32768~32767</td>
 </tr>
 <tr>
   <td>整型</td>
   <td>int（默认）</td>
-  <td>4个字节</td>
-  <td>-2的31次方~2的31次方-1</td>
+  <td>4 个字节</td>
+  <td>-2 的 31 次方~2 的 31 次方-1</td>
 </tr>
 <tr>
   <td>长整型</td>
   <td>long</td>
-  <td>8个字节</td>
-  <td>-2的63次方~2的63次方-1</td>
+  <td>8 个字节</td>
+  <td>-2 的 63 次方~2 的 63 次方-1</td>
 </tr>
 <tr>
   <td>单精度浮点数</td>
   <td>float</td>
-  <td>4个字节</td>
+  <td>4 个字节</td>
   <td>-3.4028E+38~3.4028E+38</td>
 </tr>
 <tr>
   <td>双精度浮点数</td>
   <td>double（默认）</td>
-  <td>8个字节</td>
+  <td>8 个字节</td>
   <td>-1.7977E+308~1.7977E+308</td>
 </tr>
 <tr>
   <td>字符型</td>
   <td>char</td>
-  <td>2个字节</td>
+  <td>2 个字节</td>
   <td>0~65535</td>
 </tr>
 <tr>
   <td>布尔型</td>
   <td>boolean</td>
-  <td>1个字节</td>
+  <td>1 个字节</td>
   <td>true，false</td>
 </tr>
 </tbody>
@@ -287,7 +287,7 @@ var _hmt = _hmt || [];
 </ul>
 </li>
 <li>Set：不允许重复<ul>
-<li>HashSet：无序唯一，底层基于 HashMap，存储Key</li>
+<li>HashSet：无序唯一，底层基于 HashMap，存储 Key</li>
 <li>LinkedHashSet：底层基于 LinkedHashMap</li>
 </ul>
 </li>
@@ -364,7 +364,7 @@ var _hmt = _hmt || [];
 </pre></div>
 <h3>Object 类</h3>
 <p>Java 中所有类的父类</p><p>常用方法：toString，equals</p><p>Objects 是一个工具类，其中的 equals 方法直接传递两个参数，可以防止空指针异常。</p><h3>Date 类</h3>
-<p>无参构造自动设置系统当前时间的毫秒时刻（距 1970年1月1日00:00:00 GMT），有参构造传递一个 long 值可以自定义时刻。</p><p>常用方法：getTime（把日期对象转换成时间毫秒值）</p><h3>DateFormat 类</h3>
+<p>无参构造自动设置系统当前时间的毫秒时刻（距 1970 年 1 月 1 日 00:00:00 GMT），有参构造传递一个 long 值可以自定义时刻。</p><p>常用方法：getTime（把日期对象转换成时间毫秒值）</p><h3>DateFormat 类</h3>
 <p>抽象类，可使用子类 SimpleDateFormat，构造方法传递一个日期格式。</p><table>
 <thead>
 <tr>
@@ -400,13 +400,13 @@ var _hmt = _hmt || [];
 </tbody>
 </table>
 <p>常用方法：format（将 Date 对象格式化为字符串），parse（将字符串解析为 Date 对象）</p><h3>System 类</h3>
-<p>常用方法：currentTimeMillis（获取当前时间到 1970年1月1日00:00:00 GMT 的毫秒值），arraycopy（将数组中指定的数据拷贝到另一个数组中）</p><h3>StringBuilder 类</h3>
-<p>为了解决 String 类无法修改造成的效率问题。</p><p>无参构造创建一个空的 StringBuilder 容器，有参构造创建一个StringBuilder 容器，传递一个字符串进去。</p><p>常用方法：append（在循环中效率比 + 更高），toString（将 StringBuilder 对象转换成 String 对象）</p><h3>包装类</h3>
+<p>常用方法：currentTimeMillis（获取当前时间到 1970 年 1 月 1 日 00:00:00 GMT 的毫秒值），arraycopy（将数组中指定的数据拷贝到另一个数组中）</p><h3>StringBuilder 类</h3>
+<p>为了解决 String 类无法修改造成的效率问题。</p><p>无参构造创建一个空的 StringBuilder 容器，有参构造创建一个 StringBuilder 容器，传递一个字符串进去。</p><p>常用方法：append（在循环中效率比 + 更高），toString（将 StringBuilder 对象转换成 String 对象）</p><h3>包装类</h3>
 <p>基本类型效率高，但是功能少，Java 提供了基本类型对应的包装类，实现更多功能。</p><table>
 <thead>
 <tr>
   <th>基本类型</th>
-  <th>对应的包装类（位于java.lang包中）</th>
+  <th>对应的包装类（位于 java.lang 包中）</th>
 </tr>
 </thead>
 <tbody>
@@ -505,16 +505,16 @@ var _hmt = _hmt || [];
 <h3>线程的几种状态</h3>
 <p>new，runnable，blocked，waiting，timewaiting，terminated</p><h3>创建线程的方法</h3>
 <ol>
-<li>定义Runnable接口的实现类，并重写该接口的run()方法，该run()方法的方法体同样是该线程的线程执行体。</li>
-<li>创建Runnable实现类的实例，并以此实例作为Thread的target来创建Thread对象，该Thread对象才是真正的线程对象。</li>
-<li>调用线程对象的start()方法来启动线程。</li>
+<li>定义 Runnable 接口的实现类，并重写该接口的 run() 方法，该 run() 方法的方法体同样是该线程的线程执行体。</li>
+<li>创建 Runnable 实现类的实例，并以此实例作为 Thread 的 target 来创建 Thread 对象，该 Thread 对象才是真正的线程对象。</li>
+<li>调用线程对象的 start() 方法来启动线程。</li>
 </ol>
 <h3>Thread 和 Runnable 的区别</h3>
 <p>实现 Runnable 接口比继承 Thread 类更好：</p><ol>
 <li>适合多个相同的程序代码的线程去共享同一个资源。</li>
-<li>可以避免java中的单继承的局限性。</li>
+<li>可以避免 java 中的单继承的局限性。</li>
 <li>增加程序的健壮性，实现解耦操作，代码可以被多个线程共享，代码和线程独立。</li>
-<li>线程池只能放入实现Runable或Callable类线程，不能直接放入继承Thread的类。</li>
+<li>线程池只能放入实现 Runable 或 Callable 类线程，不能直接放入继承 Thread 的类。</li>
 </ol>
 <h3>为什么我们调用 start() 方法时会执行 run() 方法，为什么我们不能直接调用 run() 方法？</h3>
 <p>调用 start 方法方可启动线程并使线程进入就绪状态，而 run 方法只是 thread 的一个普通方法调用，还是在主线程里执行。</p><h3>synchronized 关键字</h3>
@@ -547,10 +547,10 @@ var _hmt = _hmt || [];
 <li>绝对路径：从盘符开始的路径</li>
 <li>相对路径：相对于项目目录的路径</li>
 </ul>
-<p>常用方法：exist，isDirectory，isFile，createNewFile（当且仅当该名称的文件不存在时，创建一个新的空文件），delete，mkdir（创建此File表示的目录），mkdir（创建此File表示的目录以及任何必需但不存在的父目录），list（返回一个String数组，表示该File目录中所有的子文件或目录），listFiles（返回一个File数组，表示该File目录中所有的子文件或目录）</p><h3>递归</h3>
+<p>常用方法：exist，isDirectory，isFile，createNewFile（当且仅当该名称的文件不存在时，创建一个新的空文件），delete，mkdir（创建此 File 表示的目录），mkdir（创建此 File 表示的目录以及任何必需但不存在的父目录），list（返回一个 String 数组，表示该 File 目录中所有的子文件或目录），listFiles（返回一个 File 数组，表示该 File 目录中所有的子文件或目录）</p><h3>递归</h3>
 <p>指在当前方法内调用自己的这种现象</p><ul>
 <li>直接递归自身调用自身</li>
-<li>间接递归可以A方法调用B方法，B方法调用C方法，C方法调用A方法</li>
+<li>间接递归可以 A 方法调用 B 方法，B 方法调用 C 方法，C 方法调用 A 方法</li>
 </ul>
 <p>递归一定要有限定条件，保证递归能够停下，并且递归次数不能过多，否则会发生栈内存溢出。构造方法禁止递归。</p><div class="highlight"><pre><span></span><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">DiGuiDemo</span><span class="w"> </span><span class="p">{</span><span class="w">    </span>
 <span class="w">    </span><span class="c1">//计算n的阶乘，使用递归完成        </span>
@@ -633,7 +633,7 @@ var _hmt = _hmt || [];
 <h4>字节输出流 OutputStream</h4>
 <p>常用方法：close（完成操作之后必须执行），flush，write</p><h5>文件输出流 FileOutputStream</h5>
 <p>构造方法传递 File 对象或者 String 路径创建文件输出流，加一个 true 可追加数据</p><p>Windows 换行符号：<code>\r\n</code></p><p>Unix 换行符号：<code>\n</code></p><h4>字节输入流 InputStream</h4>
-<p>常用方法：close（完成操作之后必须执行），read（读取字节时会自动提升为int类型）</p><h5>文件输入流 FileInputStream</h5>
+<p>常用方法：close（完成操作之后必须执行），read（读取字节时会自动提升为 int 类型）</p><h5>文件输入流 FileInputStream</h5>
 <p>构造方法传递 File 对象或者 String 路径创建文件输入流</p><h3>字符流</h3>
 <p>中文字符占用多个字节存储，所以使用字符流处理文本文件更方便。使用系统默认的字符编码和默认字节缓冲区。字符流无法处理图片视频等非文本文件。</p><p>FileWriter 与 FileOutputStream 不同， 如果不关闭，数据只是保存到缓冲区，并未保存到文件。</p><p>在 close 执行之后，流对象无法继续使用写出别的内容，所以必须在 close 之前执行 flush 方法。</p><p>在实际开发中，IO 异常一定要处理。</p><h3>缓冲流</h3>
 <p>对四个基本流的增强，在创建流对象时，创建一个内置的默认大小的缓冲区数组，通过缓冲区读写，减少系统 IO 次数，提高读写效率。</p><h4>字节缓冲流：BufferedInputStream，BufferedOutputStream</h4>
@@ -680,24 +680,24 @@ var _hmt = _hmt || [];
 <p>注解是给计算机看的，注释是给程序员看的。也叫元数据，一种代码级别的说明。</p><h3>反射</h3>
 <p>将类的各个组成部分封装为其他对象。</p><p>可以在程序运行过程中操作这些对象，可以解耦，提高程序可扩展性。</p><p>获取 class 对象的方式：</p><ul>
 <li>Class.forName(&quot;全类名&quot;)，用于配置文件</li>
-<li>类名.class，用于参数传递</li>
-<li>对象.getClass()，用于对象获取字节码</li>
+<li>类名 .class，用于参数传递</li>
+<li>对象 .getClass()，用于对象获取字节码</li>
 </ul>
 <p>同一个字节码文件在一次程序运行过程中只会被加载一次。</p><p>class 对象功能：获取成员变量 Field，获取构造方法 Constructor，获取成员方法 Method，获取全类名</p><h3>如何解决无法使用最新的 springboot--2.2.6.RELEASE 下载 dependencies</h3>
 <p>到 maven 的 settings.xml 里注释掉 阿里云的 镜像， 让 maven 从官方库下载，就没问题了</p><h3>@RestController 写在类上，导致类中的方法全部返回了 json 数据，无法通过视图解析器跳转到页面</h3>
 <p>@RestController 是包括 @Controller 和 @ResponseBody 的组合注解</p><h3>@Repository 和 @Mapper 注解的区别</h3>
 <p>@Mapper 注解是 Mybatis 的注解，是用来说明这个是一个 Mapper，对应的 xxxMapper.xml 就是来实现这个 Mapper。然后在 service 层使用 @Autowired 注解注入。
-@Repository 注解是 Spring 的注解，使用该注解把当前类注册成一个 bean，再使用 @Autowired注入。
+@Repository 注解是 Spring 的注解，使用该注解把当前类注册成一个 bean，再使用 @Autowired 注入。
 接口上的 @Mapper 也是可以去掉的，但是要在启动类上加上 @MapperScan(value = {&quot;cn.yltang.mapper&quot;})。这句话的意思是在指定位置扫描 Mapper 类。</p><h3>前置通知</h3>
 <p>切入点方法之前执行</p><h3>MVC 设计模式</h3>
-<p>model模型层，封装数据，实体类；view视图层，jsp，html，展示数据；controller控制层，处理程序逻辑</p><h3>SpringMVC 中返回 String 时 return 的写法</h3>
+<p>model 模型层，封装数据，实体类；view 视图层，jsp，html，展示数据；controller 控制层，处理程序逻辑</p><h3>SpringMVC 中返回 String 时 return 的写法</h3>
 <ul>
 <li>return &quot;main&quot;，返回视图。</li>
-<li>需要携带request用forward，不需要则redirect。</li>
+<li>需要携带 request 用 forward，不需要则 redirect。</li>
 <li>相对路径不带/，绝对路径带/。</li>
 </ul>
 <h3>#{} 与 ${} 的区别</h3>
-<p><code>#{}</code>表示一个占位符号，通过<code>#{}</code>可以实现 preparedStatement 向占位符中设置值，自动进行 java 类型和 jdbc 类型转换， <code>#{}</code>可以有效防止 sql 注入。 <code>#{}</code>可以接收简单类型值或 pojo 属性值。 如果 parameterType 传输单个简单类型值，<code>#{}</code>括号中可以是 value 或其它名称。</p><p><code>${}</code> 表示拼接 sql 串，通过<code>${}</code>可以将 parameterType 传入的内容拼接在 sql 中且不进行 jdbc 类型转换， <code>${}</code>可以接收简单类型值或 pojo 属性值，如果 parameterType 传输单个简单类型值，<code>${}</code>括号中只能是 value。</p><h3>MyBatis 设计模式</h3>
+<p><code>#{}</code> 表示一个占位符号，通过 <code>#{}</code> 可以实现 preparedStatement 向占位符中设置值，自动进行 java 类型和 jdbc 类型转换， <code>#{}</code> 可以有效防止 sql 注入。 <code>#{}</code> 可以接收简单类型值或 pojo 属性值。 如果 parameterType 传输单个简单类型值，<code>#{}</code> 括号中可以是 value 或其它名称。</p><p><code>${}</code> 表示拼接 sql 串，通过 <code>${}</code> 可以将 parameterType 传入的内容拼接在 sql 中且不进行 jdbc 类型转换， <code>${}</code> 可以接收简单类型值或 pojo 属性值，如果 parameterType 传输单个简单类型值，<code>${}</code> 括号中只能是 value。</p><h3>MyBatis 设计模式</h3>
 <p>工厂模式 SqlSessionFactory，代理模式 MapperProxyFactory，构建者模式 SqlSessionFactoryBuilder</p><h3>MyBatis 自动提交事务的设置</h3>
 <div class="highlight"><pre><span></span><span class="nd">@Test</span><span class="w"> </span>
 <span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">testSaveUser</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">Exception</span><span class="w"> </span><span class="p">{</span><span class="w">   </span>
@@ -747,8 +747,8 @@ var _hmt = _hmt || [];
 <span class="nt">&lt;/settings&gt;</span>
 </pre></div>
 <h3>Mybatis 接口绑定</h3>
-<p>与映射文件名相同，基于动态代理来生成对象执行sql</p><h3>Mybatis 和 hebernate</h3>
-<p>h是通过实体映射模型全自动，m是写sql半自动</p><h3>Mybatis 核心对象</h3>
+<p>与映射文件名相同，基于动态代理来生成对象执行 sql</p><h3>Mybatis 和 hebernate</h3>
+<p>h 是通过实体映射模型全自动，m 是写 sql 半自动</p><h3>Mybatis 核心对象</h3>
 <p>SqlSessionFactory</p><h3>MySQL5.7 之后修改默认密码</h3>
 <div class="highlight"><pre><span></span><span class="k">ALTER</span><span class="w"> </span><span class="k">USER</span><span class="w"> </span><span class="s1">'root'</span><span class="o">@</span><span class="s1">'localhost'</span><span class="w"> </span><span class="n">IDENTIFIED</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="s1">'root密码'</span><span class="p">;</span>
 </pre></div>
@@ -986,7 +986,7 @@ var _hmt = _hmt || [];
 <li>回滚：rollback;</li>
 <li>提交：commit;</li>
 </ul>
-<p>事务提交的两种方式：</p><p>自动提交：mysql就是自动提交的，一条DML(增删改)语句会自动提交一次事务</p><p>手动提交：Oracle 数据库默认是手动提交事务，需要先开启事务，再提交</p><p>事务的四大特征：</p><ol>
+<p>事务提交的两种方式：</p><p>自动提交：mysql 就是自动提交的，一条 DML(增删改) 语句会自动提交一次事务</p><p>手动提交：Oracle 数据库默认是手动提交事务，需要先开启事务，再提交</p><p>事务的四大特征：</p><ol>
 <li>原子性：是不可分割的最小操作单位，要么同时成功，要么同时失败。</li>
 <li>持久性：当事务提交或回滚后，数据库会持久化的保存数据。</li>
 <li>隔离性：多个事务之间。相互独立。</li>
@@ -995,7 +995,7 @@ var _hmt = _hmt || [];
 <p>隔离级别：</p><ol>
 <li>read uncommitted：读未提交，产生的问题：脏读、不可重复读、幻读</li>
 <li>read committed：读已提交 （Oracle）产生的问题：不可重复读、幻读</li>
-<li>repeatable read：可重复读 （MySQL默认）产生的问题：幻读</li>
+<li>repeatable read：可重复读 （MySQL 默认）产生的问题：幻读</li>
 <li>serializable：串行化，可以解决所有的问题</li>
 </ol>
 <h3>批量将数据库中的某个字段的部分字符串更新</h3>
@@ -1186,15 +1186,15 @@ var _hmt = _hmt || [];
 </pre></div>
 <h3>实体类注解</h3>
 <ol>
-<li>表名默认使用类名,驼峰转下划线(只对大写字母进行处理),如<code>UserInfo</code>默认对应的表名为<code>user_info</code>。</li>
-<li>表名可以使用<code>@Table(name = &quot;tableName&quot;)</code>进行指定,对不符合第一条默认规则的可以通过这种方式指定表名.</li>
-<li>字段默认和<code>@Column</code>一样,都会作为表字段,表字段默认为Java对象的<code>Field</code>名字驼峰转下划线形式.</li>
-<li>可以使用<code>@Column(name = &quot;fieldName&quot;)</code>指定不符合第3条规则的字段名</li>
-<li>使用<code>@Transient</code>注解可以忽略字段,添加该注解的字段不会作为表字段使用.如果你的实体类中包含了不是数据库表中的字段，你需要给这个字段加上<code>@Transient</code>注解，这样通用Mapper在处理单表操作时就不会将标注的属性当成表字段处理！</li>
-<li><strong>建议一定是有一个<code>@Id</code>注解作为主键的字段,可以有多个<code>@Id</code>注解的字段作为联合主键.</strong></li>
-<li><strong>默认情况下,实体类中如果不存在包含<code>@Id</code>注解的字段,所有的字段都会作为主键字段进行使用(这种效率极低).</strong></li>
-<li>实体类可以继承使用,可以参考测试代码中的<code>tk.mybatis.mapper.model.UserLogin2</code>类.</li>
-<li>由于基本类型,如int作为实体类字段时会有默认值0,而且无法消除,所以实体类中建议不要使用基本类型.</li>
+<li>表名默认使用类名,驼峰转下划线 (只对大写字母进行处理),如 <code>UserInfo</code> 默认对应的表名为 <code>user_info</code>。</li>
+<li>表名可以使用 <code>@Table(name = &quot;tableName&quot;)</code> 进行指定,对不符合第一条默认规则的可以通过这种方式指定表名.</li>
+<li>字段默认和 <code>@Column</code> 一样,都会作为表字段,表字段默认为 Java 对象的 <code>Field</code> 名字驼峰转下划线形式.</li>
+<li>可以使用 <code>@Column(name = &quot;fieldName&quot;)</code> 指定不符合第 3 条规则的字段名</li>
+<li>使用 <code>@Transient</code> 注解可以忽略字段,添加该注解的字段不会作为表字段使用.如果你的实体类中包含了不是数据库表中的字段，你需要给这个字段加上 <code>@Transient</code> 注解，这样通用 Mapper 在处理单表操作时就不会将标注的属性当成表字段处理！</li>
+<li><strong>建议一定是有一个 <code>@Id</code> 注解作为主键的字段,可以有多个 <code>@Id</code> 注解的字段作为联合主键.</strong></li>
+<li><strong>默认情况下,实体类中如果不存在包含 <code>@Id</code> 注解的字段,所有的字段都会作为主键字段进行使用 (这种效率极低).</strong></li>
+<li>实体类可以继承使用,可以参考测试代码中的 <code>tk.mybatis.mapper.model.UserLogin2</code> 类.</li>
+<li>由于基本类型,如 int 作为实体类字段时会有默认值 0,而且无法消除,所以实体类中建议不要使用基本类型.</li>
 <li>主键回显：@GeneratedValue(strategy  = GenerationType.IDENTITY)</li>
 </ol>
 <h3>常用接口方法</h3>
@@ -1206,78 +1206,78 @@ var _hmt = _hmt || [];
 方法：<code>T selectByPrimaryKey(Object key);</code>
 说明：根据主键字段进行查询，方法参数必须包含完整的主键属性，查询条件使用等号</p><p>接口：<code>SelectAllMapper</code>
 方法：<code>List selectAll();</code>
-说明：查询全部结果，select(null)方法能达到同样的效果</p><p>接口：<code>SelectOneMapper</code>
+说明：查询全部结果，select(null) 方法能达到同样的效果</p><p>接口：<code>SelectOneMapper</code>
 方法：<code>T selectOne(T record);</code>
 说明：根据实体中的属性进行查询，只能有一个返回值，有多个结果是抛出异常，查询条件使用等号</p><p>接口：<code>SelectCountMapper</code>
 方法：<code>int selectCount(T record);</code>
 说明：根据实体中的属性查询总数，查询条件使用等号</p><h5>Insert</h5>
 <p>接口：<code>InsertMapper</code>
 方法：<code>int insert(T record);</code>
-说明：保存一个实体，null的属性也会保存，不会使用数据库默认值</p><p>接口：<code>InsertSelectiveMapper</code>
+说明：保存一个实体，null 的属性也会保存，不会使用数据库默认值</p><p>接口：<code>InsertSelectiveMapper</code>
 方法：<code>int insertSelective(T record);</code>
-说明：保存一个实体，null的属性不会保存，会使用数据库默认值</p><h5>Update</h5>
+说明：保存一个实体，null 的属性不会保存，会使用数据库默认值</p><h5>Update</h5>
 <p>接口：<code>UpdateByPrimaryKeyMapper</code>
 方法：<code>int updateByPrimaryKey(T record);</code>
-说明：根据主键更新实体全部字段，null值会被更新</p><p>接口：<code>UpdateByPrimaryKeySelectiveMapper</code>
+说明：根据主键更新实体全部字段，null 值会被更新</p><p>接口：<code>UpdateByPrimaryKeySelectiveMapper</code>
 方法：<code>int updateByPrimaryKeySelective(T record);</code>
-说明：根据主键更新属性不为null的值</p><h5>Delete</h5>
+说明：根据主键更新属性不为 null 的值</p><h5>Delete</h5>
 <p>接口：<code>DeleteMapper</code>
 方法：<code>int delete(T record);</code>
 说明：根据实体属性作为条件进行删除，查询条件使用等号</p><p>接口：<code>DeleteByPrimaryKeyMapper</code>
 方法：<code>int deleteByPrimaryKey(Object key);</code>
 说明：根据主键字段进行删除，方法参数必须包含完整的主键属性</p><h5>base 组合接口</h5>
 <p>接口：<code>BaseSelectMapper</code>
-方法：包含上面Select的4个方法</p><p>接口：<code>BaseInsertMapper</code>
-方法：包含上面Insert的2个方法</p><p>接口：<code>BaseUpdateMapper</code>
-方法：包含上面Update的2个方法</p><p>接口：<code>BaseDeleteMapper</code>
-方法：包含上面Delete的2个方法</p><h5>CRUD 组合接口</h5>
+方法：包含上面 Select 的 4 个方法</p><p>接口：<code>BaseInsertMapper</code>
+方法：包含上面 Insert 的 2 个方法</p><p>接口：<code>BaseUpdateMapper</code>
+方法：包含上面 Update 的 2 个方法</p><p>接口：<code>BaseDeleteMapper</code>
+方法：包含上面 Delete 的 2 个方法</p><h5>CRUD 组合接口</h5>
 <p>接口：<code>BaseMapper</code>
-方法：继承了base组合接口中的4个组合接口，包含完整的CRUD方法</p><h4>Example 方法</h4>
+方法：继承了 base 组合接口中的 4 个组合接口，包含完整的 CRUD 方法</p><h4>Example 方法</h4>
 <p>接口：<code>SelectByExampleMapper</code>
 方法：<code>List selectByExample(Object example);</code>
-说明：根据Example条件进行查询
-<strong>重点：</strong>这个查询支持通过<code>Example</code>类指定查询列，通过<code>selectProperties</code>方法指定查询列</p><p>接口：<code>SelectCountByExampleMapper</code>
+说明：根据 Example 条件进行查询
+<strong>重点：</strong>这个查询支持通过 <code>Example</code> 类指定查询列，通过 <code>selectProperties</code> 方法指定查询列</p><p>接口：<code>SelectCountByExampleMapper</code>
 方法：<code>int selectCountByExample(Object example);</code>
-说明：根据Example条件进行查询总数</p><p>接口：<code>UpdateByExampleMapper</code>
+说明：根据 Example 条件进行查询总数</p><p>接口：<code>UpdateByExampleMapper</code>
 方法：<code>int updateByExample(@Param(&quot;record&quot;) T record, @Param(&quot;example&quot;) Object example);</code>
-说明：根据Example条件更新实体<code>record</code>包含的全部属性，null值会被更新</p><p>接口：<code>UpdateByExampleSelectiveMapper</code>
+说明：根据 Example 条件更新实体 <code>record</code> 包含的全部属性，null 值会被更新</p><p>接口：<code>UpdateByExampleSelectiveMapper</code>
 方法：<code>int updateByExampleSelective(@Param(&quot;record&quot;) T record, @Param(&quot;example&quot;) Object example);</code>
-说明：根据Example条件更新实体<code>record</code>包含的不是null的属性值</p><p>接口：<code>DeleteByExampleMapper</code>
+说明：根据 Example 条件更新实体 <code>record</code> 包含的不是 null 的属性值</p><p>接口：<code>DeleteByExampleMapper</code>
 方法：<code>int deleteByExample(Object example);</code>
-说明：根据Example条件删除数据</p><h5>Example 组合接口</h5>
+说明：根据 Example 条件删除数据</p><h5>Example 组合接口</h5>
 <p>接口：<code>ExampleMapper</code>
-方法：包含上面Example中的5个方法</p><h4>Condition 方法</h4>
-<p>Condition方法和Example方法作用完全一样，只是为了避免Example带来的歧义，提供的的Condition方法</p><p>接口：<code>SelectByConditionMapper</code>
+方法：包含上面 Example 中的 5 个方法</p><h4>Condition 方法</h4>
+<p>Condition 方法和 Example 方法作用完全一样，只是为了避免 Example 带来的歧义，提供的的 Condition 方法</p><p>接口：<code>SelectByConditionMapper</code>
 方法：<code>List selectByCondition(Object condition);</code>
-说明：根据Condition条件进行查询</p><p>接口：<code>SelectCountByConditionMapper</code>
+说明：根据 Condition 条件进行查询</p><p>接口：<code>SelectCountByConditionMapper</code>
 方法：<code>int selectCountByCondition(Object condition);</code>
-说明：根据Condition条件进行查询总数</p><p>接口：<code>UpdateByConditionMapper</code>
+说明：根据 Condition 条件进行查询总数</p><p>接口：<code>UpdateByConditionMapper</code>
 方法：<code>int updateByCondition(@Param(&quot;record&quot;) T record, @Param(&quot;example&quot;) Object condition);</code>
-说明：根据Condition条件更新实体<code>record</code>包含的全部属性，null值会被更新</p><p>接口：<code>UpdateByConditionSelectiveMapper</code>
+说明：根据 Condition 条件更新实体 <code>record</code> 包含的全部属性，null 值会被更新</p><p>接口：<code>UpdateByConditionSelectiveMapper</code>
 方法：<code>int updateByConditionSelective(@Param(&quot;record&quot;) T record, @Param(&quot;example&quot;) Object condition);</code>
-说明：根据Condition条件更新实体<code>record</code>包含的不是null的属性值</p><p>接口：<code>DeleteByConditionMapper</code>
+说明：根据 Condition 条件更新实体 <code>record</code> 包含的不是 null 的属性值</p><p>接口：<code>DeleteByConditionMapper</code>
 方法：<code>int deleteByCondition(Object condition);</code>
-说明：根据Condition条件删除数据</p><h5>Condition 组合接口</h5>
+说明：根据 Condition 条件删除数据</p><h5>Condition 组合接口</h5>
 <p>接口：<code>ConditionMapper</code>
-方法：包含上面Condition中的5个方法</p><h4>RowBounds</h4>
-<p>默认为<strong>内存分页</strong>，可以配合<a href="http://git.oschina.net/free/Mybatis_PageHelper">PageHelper</a>实现物理分页</p><p>接口：<code>SelectRowBoundsMapper</code>
+方法：包含上面 Condition 中的 5 个方法</p><h4>RowBounds</h4>
+<p>默认为<strong>内存分页</strong>，可以配合 <a href="http://git.oschina.net/free/Mybatis_PageHelper">PageHelper</a> 实现物理分页</p><p>接口：<code>SelectRowBoundsMapper</code>
 方法：<code>List selectByRowBounds(T record, RowBounds rowBounds);</code>
-说明：根据实体属性和RowBounds进行分页查询</p><p>接口：<code>SelectByExampleRowBoundsMapper</code>
+说明：根据实体属性和 RowBounds 进行分页查询</p><p>接口：<code>SelectByExampleRowBoundsMapper</code>
 方法：<code>List selectByExampleAndRowBounds(Object example, RowBounds rowBounds);</code>
-说明：根据example条件和RowBounds进行分页查询</p><p>接口：<code>SelectByConditionRowBoundsMapper</code>
+说明：根据 example 条件和 RowBounds 进行分页查询</p><p>接口：<code>SelectByConditionRowBoundsMapper</code>
 方法：<code>List selectByConditionAndRowBounds(Object condition, RowBounds rowBounds);</code>
-说明：根据example条件和RowBounds进行分页查询，该方法和selectByExampleAndRowBounds完全一样，只是名字改成了Condition</p><h5>RowBounds 组合接口</h5>
+说明：根据 example 条件和 RowBounds 进行分页查询，该方法和 selectByExampleAndRowBounds 完全一样，只是名字改成了 Condition</p><h5>RowBounds 组合接口</h5>
 <p>接口：<code>RowBoundsMapper</code>
-方法：包含上面RowBounds中的前两个方法，不包含<code>selectByConditionAndRowBounds</code></p><h4>special 特殊接口</h4>
+方法：包含上面 RowBounds 中的前两个方法，不包含 <code>selectByConditionAndRowBounds</code></p><h4>special 特殊接口</h4>
 <p>这些接口针对部分数据库设计，不是所有数据库都支持</p><p>接口：<code>InsertListMapper</code>
 方法：<code>int insertList(List recordList);</code>
-说明：批量插入，支持批量插入的数据库可以使用，例如MySQL,H2等，另外该接口限制实体包含<code>id</code>属性并且必须为自增列</p><p>接口：<code>InsertUseGeneratedKeysMapper</code>
+说明：批量插入，支持批量插入的数据库可以使用，例如 MySQL,H2 等，另外该接口限制实体包含 <code>id</code> 属性并且必须为自增列</p><p>接口：<code>InsertUseGeneratedKeysMapper</code>
 方法：<code>int insertUseGeneratedKeys(T record);</code>
-说明：插入数据，限制为实体包含<code>id</code>属性并且必须为自增列，实体配置的主键策略无效</p><h4>MySQL 专用</h4>
+说明：插入数据，限制为实体包含 <code>id</code> 属性并且必须为自增列，实体配置的主键策略无效</p><h4>MySQL 专用</h4>
 <p>接口：<code>MySqlMapper</code>
 继承方法：<code>int insertList(List recordList);</code>
 继承方法：<code>int insertUseGeneratedKeys(T record);</code>
-说明：该接口不包含方法，继承了special中的<code>InsertListMapper</code>和<code>InsertUseGeneratedKeysMapper</code></p><h3>Jsp 四个作用域九个内置对象</h3>
+说明：该接口不包含方法，继承了 special 中的 <code>InsertListMapper</code> 和 <code>InsertUseGeneratedKeysMapper</code></p><h3>Jsp 四个作用域九个内置对象</h3>
 <table>
 <thead>
 <tr>
@@ -1339,31 +1339,31 @@ var _hmt = _hmt || [];
 </tr>
 <tr>
   <td>Alt+Ins</td>
-  <td>自动生成代码，toString，get，set等方法</td>
+  <td>自动生成代码，toString，get，set 等方法</td>
 </tr>
 <tr>
-  <td>Alt+Shift+上下箭头</td>
+  <td>Alt+Shift+ 上下箭头</td>
   <td>移动当前代码行</td>
 </tr>
 </tbody>
 </table>
 <h3>IDEA 将包展开</h3>
-<p>右键项目目录左边竖向的<code>Project</code>按钮，取消勾选<code>Compact Middle Packages</code>。</p><h3>IDEA 设置项目文件夹类型</h3>
+<p>右键项目目录左边竖向的 <code>Project</code> 按钮，取消勾选 <code>Compact Middle Packages</code>。</p><h3>IDEA 设置项目文件夹类型</h3>
 <ul>
-<li><p>在任意需要更改类型的文件夹上右键选择<code>Make Directory as</code>。</p></li>
+<li><p>在任意需要更改类型的文件夹上右键选择 <code>Make Directory as</code>。</p></li>
 <li><p><code>File</code>-<code>Project Structure</code>-<code>Modules</code>。</p></li>
 </ul>
-<h3>IDEA设置背景图片</h3>
+<h3>IDEA 设置背景图片</h3>
 <ul>
-<li><p>双击shift搜索</p></li>
-<li><p>输入image</p></li>
+<li><p>双击 shift 搜索</p></li>
+<li><p>输入 image</p></li>
 </ul>
 <h3>Cannot access org.springframework.context.ConfigurableApplicationContext</h3>
-<p>新导入项目，提示报 Cannot access org.springframework.context.ConfigurableApplicationContext的错，百度一番，需删除导入项目自动生成的xxx.iml ，然后刷新下右侧maven tab即可，这里记录一下。</p><h3>创建版本库</h3>
+<p>新导入项目，提示报 Cannot access org.springframework.context.ConfigurableApplicationContext 的错，百度一番，需删除导入项目自动生成的 xxx.iml ，然后刷新下右侧 maven tab 即可，这里记录一下。</p><h3>创建版本库</h3>
 <p>在需要创建版本库的目录下执行：</p>
 <pre><code>git init
 </code></pre>
-<p>会创建一个隐藏的<code>.git</code>目录。</p><h3>Git 工作流程</h3>
+<p>会创建一个隐藏的 <code>.git</code> 目录。</p><h3>Git 工作流程</h3>
 <ol>
 <li>从远程仓库克隆项目至本地：</li>
 </ol>
@@ -1371,7 +1371,7 @@ var _hmt = _hmt || [];
 <pre><code>git clone https://github.com/luhexyz/site-Blog.git
 </code></pre>
 <ol start="2">
-<li>在本地仓库中<code>checkout</code>代码并修改；</li>
+<li>在本地仓库中 <code>checkout</code> 代码并修改；</li>
 <li>将代码提交到暂存区：</li>
 </ol>
 
@@ -1418,24 +1418,24 @@ var _hmt = _hmt || [];
 <p>或者：</p>
 <pre><code>git submodule update --init --recursive
 </code></pre>
-<p>即可下载子模块代码。</p><p>若在整个项目<code>clone</code>时添加<code>--recursive</code>，也可以下载子模块代码：</p>
+<p>即可下载子模块代码。</p><p>若在整个项目 <code>clone</code> 时添加 <code>--recursive</code>，也可以下载子模块代码：</p>
 <pre><code>git clone --recursive https://github.com/luhexyz/site-Blog.git
 </code></pre>
 <h3>删除子模块</h3>
-<p><code>Kepler</code>为子模块名。</p>
+<p><code>Kepler</code> 为子模块名。</p>
 <pre><code>git rm --cached Kepler
 rm -rf Kepler
 </code></pre>
-<p>删除<code>.gitmodules</code>文件中的相关模块信息：</p>
+<p>删除 <code>.gitmodules</code> 文件中的相关模块信息：</p>
 <pre><code>[submodule &quot;Kepler&quot;]
   path = Kepler
   url = https://github.com/AlanDecode/Maverick-Theme-Kepler.git
 </code></pre>
-<p>删除<code>.git/config</code>中的相关子模块信息：</p>
+<p>删除 <code>.git/config</code> 中的相关子模块信息：</p>
 <pre><code>[submodule &quot;Kepler&quot;]
   url = https://github.com/AlanDecode/Maverick-Theme-Kepler.git
 </code></pre>
-<p>删除<code>.git</code>文件夹中的相关子模块文件：</p>
+<p>删除 <code>.git</code> 文件夹中的相关子模块文件：</p>
 <pre><code>rm -rf .git/modules/Kepler
 </code></pre>
 
@@ -1509,7 +1509,7 @@ rm -rf Kepler
     <script defer src="https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/assets/auto-render.min.js" onload="renderMathInElement(document.body, mathOpts);"></script>
 
     <script src="https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/assets/ExSearch/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/assets/ExSearch/ExSearch-493cb9cd89.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/Pikaconan/site-Blog@gh-pages/assets/ExSearch/ExSearch-2195eaeda5.js"></script>
 
     
     </body>
