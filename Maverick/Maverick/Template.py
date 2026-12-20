@@ -74,7 +74,7 @@ class Template:
         for post in self._posts[:10]:
             meta = post.meta
             fe = fg.add_entry()
-            fe.title(meta['title'])
+            fe.title(post.title_text)
             fe.link(href=router.gen_permalink_by_meta(meta))
             fe.guid(router.gen_permalink_by_meta(meta), True)
             fe.pubDate(meta['date'].date)

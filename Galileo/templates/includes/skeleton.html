@@ -6,7 +6,7 @@
     <meta name="renderer" content="webkit">
     <meta name="HandheldFriendly" content="true">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="keywords" content="{{ ','.join(config.key_words) }}" />
+    <meta name="keywords" content="{{ ','.join(config.key_words) | e }}" />
     <meta name="generator" content="{{ maverick_version }}" />
     <meta name="template" content="Galileo" />
     <link rel="alternate" type="application/rss+xml" title="{{ fp(config.site_name) }} &raquo; RSS 2.0" href="{{ fp(config.site_prefix) }}feed/index.xml" />
@@ -35,8 +35,8 @@
             <header id="ga-header">
                 <div first>
                     <aside id="ga-brand">
-                        <h1 class="brand"><a class="no-style" href="{{ fp(config.site_prefix) }}">{{ fp(config.site_name) }}</a></h1>
-                        <p>{{ fp(config.description) }}</p>
+                        <h1 class="brand"><a class="no-style" href="{{ fp(config.site_prefix) | e }}">{{ fp(config.site_name) | e }}</a></h1>
+                        <p>{{ fp(config.description) | e }}</p>
                     </aside>
                 </div>
                 <div second id="ga-nav">
@@ -50,11 +50,11 @@
                 <footer class="ga-mono" id="ga-footer">
                     <section>
                         <span id="ga-uptime"></span>
-                        <span class="brand">{{ fp(config.site_name) }}</span>
+                        <span class="brand">{{ fp(config.site_name) | e }}</span>
                     </section>
                     <section>
                         <p class="copyright">
-                            <span>Copyright © {{ moment.now().format('%Y') }} {{ fp(config.author) }}</span>
+                            <span>Copyright © {{ moment.now().format('%Y') }} {{ fp(config.author) | e }}</span>
                             <span>Powered by <a no-style href="https://github.com/AlanDecode/Maverick" target="_blank">Maverick & Galileo</a></span>
                         </p>
                         <div class="copyright">
@@ -89,7 +89,7 @@
     <script defer src="{{ Router.gen_static_file_prefix() }}assets/auto-render.min.js" onload="renderMathInElement(document.body, mathOpts);"></script>
 
     <script src="{{ Router.gen_static_file_prefix() }}assets/ExSearch/jquery.min.js"></script>
-    <script src="{{ Router.gen_static_file_prefix() }}assets/ExSearch/ExSearch-493cb9cd89.js"></script>
+    <script src="{{ Router.gen_static_file_prefix() }}assets/ExSearch/ExSearch-2195eaeda5.js"></script>
 
     {{ fp(config.body_addon) }}
     </body>

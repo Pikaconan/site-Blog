@@ -3,6 +3,7 @@
 import os
 import moment
 from .Config import g_conf
+from .Typography import spacing_html
 
 class Metadata(dict):
     """Metadata
@@ -12,14 +13,15 @@ class Metadata(dict):
 
     def __init__(self, fr):
         dict.__init__({})
-        self["title"] = str(fr.get("title", ""))
-        self["slug"] = str(fr.get("slug", self["title"]))
+        raw_title = str(fr.get("title", ""))
+        self["slug"] = str(fr.get("slug", raw_title))
+        self["title"] = spacing_html(raw_title)
         self["date"] = moment.date(str(fr.get("date", ""))).locale(g_conf.locale)
         self["layout"] = str(fr.get("layout", "post"))
         self["status"] = str(fr.get("status", "publish"))
         self["author"] = str(fr.get("author", ""))
         self["banner"] = str(fr.get("banner", ""))
-        self["excerpt"] = str(fr.get("excerpt", ""))
+        self["excerpt"] = spacing_html(str(fr.get("excerpt", "")))
         self["path"] = ""
         self["showfull"] = bool(fr.get("showfull", False))
         self["comment"] = bool(fr.get("comment", True))

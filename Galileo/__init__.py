@@ -8,6 +8,7 @@ from Maverick.Template import Template, Pager
 from Maverick.Content import ContentList, group_by_category, group_by_tagname
 from Maverick.Utils import logged_func, gen_hash, unify_joinpath, copytree
 from Maverick.Utils import safe_write, safe_read
+from Maverick.Typography import html_to_text
 from .utils import tr, build_navs, build_links, filterPrefix
 
 import os
@@ -225,16 +226,12 @@ class Galileo(Template):
         def render_search_cache(post_list, page_list):
             router = self._router
 
-            def strip(text):
-                r = re.compile(r'<[^>]+>', re.S)
-                return r.sub('', text)
-
             def gen_entry(content):
                 entry = {
-                    "title": content.get_meta('title'),
+                    "title": content.title_text,
                     "date": str(content.get_meta('date')),
                     "path": router.gen_permalink_by_content(content),
-                    "text": strip(content.parsed),
+                    "text": html_to_text(content.parsed),
                     "categories": [],
                     "tags": []
                 }

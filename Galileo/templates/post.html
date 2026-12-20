@@ -4,8 +4,8 @@
 <section id="ga-content_pager">
 {% if not content_next is none %}
     <div class="next">
-        <a class="ga-highlight" href="{{ Router.gen_permalink_by_content(content_next) }}">{{ content_next.get_meta('title') }}</a>
-        <p class="yue">{{ content_next.excerpt }}</p>
+        <a class="ga-highlight" href="{{ Router.gen_permalink_by_content(content_next) }}">{{ content_next.title_text | e }}</a>
+        <p class="yue">{% if content_next.excerpt_is_html %}{{ content_next.excerpt }}{% else %}{{ content_next.excerpt | e }}{% endif %}</p>
     </div>
 {% else %}
     <div class="next">
@@ -15,8 +15,8 @@
 {% endif %}
 {% if not content_prev is none %}
     <div class="prev">
-        <a class="ga-highlight" href="{{ Router.gen_permalink_by_content(content_prev) }}">{{ content_prev.get_meta('title') }}</a>
-        <p class="yue">{{ content_prev.excerpt }}</p>
+        <a class="ga-highlight" href="{{ Router.gen_permalink_by_content(content_prev) }}">{{ content_prev.title_text | e }}</a>
+        <p class="yue">{% if content_prev.excerpt_is_html %}{{ content_prev.excerpt }}{% else %}{{ content_prev.excerpt | e }}{% endif %}</p>
     </div>
 {% else %}
     <div class="prev">

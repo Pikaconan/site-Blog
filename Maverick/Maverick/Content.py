@@ -2,6 +2,7 @@
 
 from .Metadata import Metadata
 from .Markdown import Markdown
+from .Typography import spacing_html, html_to_text
 from .Utils import safe_read
 from .Config import g_conf
 
@@ -40,27 +41,47 @@ class Content():
         self._parsed = None
         self._excerpt = None
 
+    def _has_explicit_excerpt(self):
+        output = self.get_meta("excerpt")
+        return output != "" and output != "None"
+
     @property
     def excerpt(self):
         if self._excerpt is None:
-            def strip(text):
-                    r = re.compile(r'<[^>]+>', re.S)
-                    return r.sub('', text)
-
             output = self.get_meta("excerpt")
-            if output != "" and output != "None":
-                return output
+            if self._has_explicit_excerpt():
+                self._excerpt = spacing_html(output)
+                return self._excerpt
 
             # find <!--more-->
             index = self.parsed.find('<!--more-->')
             if index != -1:
-                output = strip(self.parsed[:index])
+                output = html_to_text(self.parsed[:index])
             else:
-                output = strip(self.parsed)
-                output = output[:output.find('\n')]
+                output = html_to_text(self.parsed)
+                newline_index = output.find('\n')
+                if newline_index != -1:
+                    output = output[:newline_index]
             self._excerpt = output
 
         return self._excerpt
+
+    @property
+    def excerpt_is_html(self):
+        """True when the excerpt comes from explicit frontmatter HTML."""
+        return self._has_explicit_excerpt()
+
+    @property
+    def excerpt_text(self):
+        """Plain-text excerpt for SEO/meta contexts."""
+        if self._has_explicit_excerpt():
+            return html_to_text(self.excerpt)
+        return self.excerpt
+
+    @property
+    def title_text(self):
+        """Plain-text title for HTML text/attribute contexts."""
+        return html_to_text(self.get_meta('title') or '')
 
     @property
     def parsed(self):
