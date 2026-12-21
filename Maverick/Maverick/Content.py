@@ -10,6 +10,64 @@ import re
 import yaml
 
 
+_FRONTMATTER_RE = re.compile(
+    r'\A---[ \t]*\r?\n(.*?)^---[ \t]*(?:(?:\r?\n)|\Z)',
+    re.DOTALL | re.MULTILINE,
+)
+
+
+def _frontmatter_error_message(path, exc):
+    location = path if path else '<string>'
+    mark = getattr(exc, 'problem_mark', None)
+    if mark is not None:
+        # The YAML payload starts on line 2 of the file (after opening ---).
+        line = mark.line + 2
+        column = mark.column + 1
+        problem = getattr(exc, 'problem', None) or str(exc)
+        return ('Invalid frontmatter in %s (line %d, column %d): %s'
+                % (location, line, column, problem))
+    return 'Invalid frontmatter in %s: %s' % (location, exc)
+
+
+def parse_frontmatter(content, path=None):
+    """Split a Markdown document into (frontmatter dict, body).
+
+    Only a block that starts at the very beginning of the file is treated as
+    frontmatter (after an optional UTF-8 BOM). Both LF and CRLF line endings
+    are supported. A missing block, a single ``---`` line, or a non-mapping
+    block leaves the whole document as body, so horizontal rules in the
+    article body can never be mistaken for frontmatter.
+
+    A block that starts with ``---`` and closes with ``---`` must contain
+    either blank content or a valid YAML mapping. YAML syntax errors and
+    invalid scalar values (for example an impossible date) raise ValueError
+    with the file path and location instead of silently publishing the body.
+    """
+    if content.startswith('\ufeff'):
+        content = content[1:]
+
+    m = _FRONTMATTER_RE.match(content)
+    if not m:
+        return {}, content
+
+    raw = m.group(1)
+    if raw.strip() == '':
+        return {}, content[m.end():]
+
+    try:
+        loaded = yaml.safe_load(raw)
+    except (yaml.YAMLError, ValueError) as exc:
+        raise ValueError(_frontmatter_error_message(path, exc)) from exc
+
+    # A non-empty block that is not a YAML mapping (including comment-only or
+    # "null" payloads that safe_load returns as None) is not frontmatter:
+    # preserve the entire document as body so no content is swallowed.
+    if not isinstance(loaded, dict):
+        return {}, content
+
+    return loaded, content[m.end():]
+
+
 def group_by_tagname(tag):
     def criteria(content):
         return tag in content.get_meta('tags')
@@ -27,13 +85,12 @@ class Content():
     def __init__(self, path):
         content = safe_read(path)
 
-        # parse frontmatter
-        r = re.compile(r'---([\s\S]*?)---')
-        m = r.match(content)
+        # parse frontmatter (only at the very beginning of the file)
+        frontmatter, body = parse_frontmatter(content, path=path)
 
-        self.meta = Metadata(yaml.safe_load(m.group(1)))
+        self.meta = Metadata(frontmatter, path=path)
         self.meta['path'] = path
-        self.text = content[len(m.group(0)):]
+        self.text = body
 
         self.skip = not self.get_meta('status').lower() in [
             "publish", "published"]

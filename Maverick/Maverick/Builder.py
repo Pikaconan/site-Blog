@@ -130,9 +130,13 @@ class Builder:
 
         print('Loading contents...')
         walker = os.walk(self._config.source_dir)
-        source_abs_dir = pathlib.PurePath(
-            os.path.abspath(self._config.source_dir))
-        for path, _, filelist in walker:
+        source_abs_path = os.path.abspath(self._config.source_dir)
+        source_abs_dir = pathlib.PurePath(source_abs_path)
+        for path, dirs, filelist in walker:
+            # Prune only <source_dir>/hidden so hidden articles are never
+            # scanned at all (no pages, lists, feeds, sitemap or search entry).
+            if os.path.normcase(os.path.abspath(path)) == os.path.normcase(source_abs_path):
+                dirs[:] = [d for d in dirs if d != 'hidden']
             for file in filelist:
                 if file.split(".")[-1].lower() == "md" or \
                         file.split(".")[-1].lower() == "markdown":
